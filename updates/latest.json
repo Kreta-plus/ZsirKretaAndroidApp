@@ -1,40 +1,113 @@
 {
-  "versionCode": 14,
-  "versionName": "3.1",
-  "date": "2026-12-14",
+  "versionCode": 12,
+  "versionName": "2.8",
+  "date": "2026-11-16",
   "minSdk": 26,
-  "apk": "Fecnify-3.1.apk",
-  "size": 9869136,
-  "sha256": "6e25e131fb7aa70185076c81ee0a9cb3c6194b2a41f3ee1129742286d94cc023",
-  "signer": "e47c0640f962a93392486cba85185710c44f48ddde9ee16834b8af36a2708a31",
+  "apk": "ZsirKreta-2.8.apk",
+  "size": 9803620,
+  "sha256": "a0985d78a3fec2d7f5d223088f975baa90fcce6318ac4764dca5180826029070",
+  "signer": "b6e7b48b6df708d95c563a5db89dd73993c5e916fb5a03c2b9a40e0f09d64ee8",
   "notes": [
-    "Új: összekötve a webes verzióval, a beállításaid és a közös felírások mindenhol ugyanazok",
-    "Új: belépés e-mail címmel, és e-mail cím csatolása a Beállításokban",
-    "Új: közös házi és dolgozat felírása az osztálynak vagy a csoportnak",
-    "Új: a kezdőlap elrendezése szerkeszthető",
-    "Az órarend ujjal lapozható, és gyorsabb lett a frissítés"
+    "Új: az app új neve Fecnify, új logóval",
+    "Új: hamarosan átköltözhetsz az új Fecnify appba: egy koppintás, és a belépésed meg a beállításaid is átkerülnek"
   ],
   "versions": [
     {
-      "versionCode": 14,
-      "versionName": "3.1",
-      "date": "2026-12-14",
+      "versionCode": 12,
+      "versionName": "2.8",
+      "date": "2026-11-16",
       "notes": [
-        "Új: összekötve a webes verzióval, a beállításaid és a közös felírások mindenhol ugyanazok",
-        "Új: belépés e-mail címmel, és e-mail cím csatolása a Beállításokban",
-        "Új: közös házi és dolgozat felírása az osztálynak vagy a csoportnak",
-        "Új: a kezdőlap elrendezése szerkeszthető",
-        "Az órarend ujjal lapozható, és gyorsabb lett a frissítés"
+        "Új: az app új neve Fecnify, új logóval",
+        "Új: hamarosan átköltözhetsz az új Fecnify appba: egy koppintás, és a belépésed meg a beállításaid is átkerülnek"
       ]
     },
     {
-      "versionCode": 13,
-      "versionName": "3.0",
-      "date": "2026-11-16",
+      "versionCode": 11,
+      "versionName": "2.7",
+      "date": "2026-11-12",
       "notes": [
-        "Új: a ZsírKréta új neve Fecnify, új logóval",
-        "A belépésed és a beállításaid átkerültek a régi appból, minden ugyanúgy működik"
+        "Javítva: a helyettesítő tanár most már megjelenik az órarendben és az értesítésekben (eddig a KRÉTA rossz mezőjéből olvastuk)",
+        "Új: a házikra koppintva minden részlet látszik (teljes szöveg, határidő, tanár, melyik órára kell), és ott is késznek jelölhető",
+        "Javítva: a Megjelenés beállításainál a csúszkák nem ugrálnak, mindig átállnak, és állítás után nem ugrik el az oldal",
+        "Új: névtelen használati statisztika, hogy lássuk, hányan használják az appot"
+      ]
+    },
+    {
+      "versionCode": 10,
+      "versionName": "2.6",
+      "date": "2026-11-12",
+      "notes": [
+        "Új: a Jegyek oldal tantárgyanként mutatja az átlagot; koppints a tantárgyra a jegyeiért, a jegyre a részleteiért",
+        "Új: az órarendben az órára koppintva minden részlet látszik (dolgozat, házi, helyettesítés), a helyettesítés és az elmaradó óra kiemelve",
+        "Új: Kapcsolatok oldal a Discord-szerverrel, és hibabejelentés, ötlet vagy üzenet a fejlesztőknek (Továbbiak → Hiba / ötlet)",
+        "Új: oldalváltó animációk, mint a weboldalon (Beállítások → Megjelenés)",
+        "Új: jegyszínek, a Tervező új neve Jegyzetek, és bekerült az ÁSZF",
+        "Új: előzetes (pre-release) verziók a fejlesztőknek (Beállítások → Fejlesztői)",
+        "Hiány: (Az alkalmazásban nem írja a helyettesítéseket!!!)"
+      ]
+    },
+    {
+      "versionCode": 9,
+      "versionName": "2.5",
+      "date": "2026-11-05",
+      "notes": [
+        "Új: a belépés akkor is megmarad, ha napokig nem nyitod meg az appot (a háttérben naponta kétszer megújítja a KRÉTA-belépést)",
+        "Javítva: a KRÉTA átmeneti hibáinál (szerverhiba, karbantartás) az app nem léptet ki, hanem később újrapróbálja",
+        "Új: automatikus hibajelentés, hogy a hibákat gyorsabban javíthassuk"
+      ]
+    },
+    {
+      "versionCode": 8,
+      "versionName": "2.4",
+      "date": "2026-11-05",
+      "notes": [
+        "Új: óra előtti emlékeztető – X perccel minden óra előtt, vagy csak a nap első órája előtt (Beállítások → Értesítések)",
+        "Új: az órarend és a kezdőlap a telefon órája szerint mutatja, melyik óra tart, mennyi van még hátra, és mennyi múlva kezdődik a következő",
+        "Új: a Beállítások csoportokba rendezve, mint a weben",
+        "Javítva: az órák nem ugrálnak frissítéskor, és nem villan fel a „Betöltés…” az órarendben"
+      ]
+    },
+    {
+      "versionCode": 7,
+      "versionName": "2.3",
+      "date": "2026-11-03",
+      "notes": [
+        "Új: Alkalmazás értesítések",
+        "Javítva: -"
+      ]
+    },
+    {
+      "versionCode": 4,
+      "versionName": "2.2",
+      "date": "2026-11-03",
+      "notes": [
+        "Új: ...",
+        "Javítva: Tesztelés"
+      ]
+    },
+    {
+      "versionCode": 3,
+      "versionName": "2.1",
+      "date": "2026-11-03",
+      "notes": [
+        "Beépített frissítés: az app jelzi, letölti és ellenőrzi az új verziót",
+        "A weboldal kinézete: 12 színtéma, háttér- és kártyastílusok, kiemelőszínű összesítők",
+        "Belépés a KRÉTA saját oldalán, a jelszavad nem kerül az appba",
+        "Percenkénti automatikus frissítés, a KRÉTA felé legfeljebb percenként"
       ]
     }
-  ]
+  ],
+  "successor": {
+    "versionCode": 13,
+    "versionName": "3.0",
+    "date": "2026-11-16",
+    "minSdk": 26,
+    "apk": "Fecnify-3.0.apk",
+    "size": 9803600,
+    "sha256": "a11f689e3a48b929083c7c5b65e5e51d2535589342a3b8adf3613fdc25be9dec",
+    "signer": "e47c0640f962a93392486cba85185710c44f48ddde9ee16834b8af36a2708a31",
+    "notes": [
+      "A ZsírKréta új neve Fecnify: telepítsd, és a belépésed meg a beállításaid átkerülnek, nem kell újra belépned"
+    ]
+  }
 }
